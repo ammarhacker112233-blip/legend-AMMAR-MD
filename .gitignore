@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+config.env
+token.js
+*.session
+session/
+kingbadboitimewisher/pairing/*/creds.json
